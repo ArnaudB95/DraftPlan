@@ -1,0 +1,338 @@
+{
+  "config": {
+    "noticeChannelId": "1497162557079683232",
+    "draftChannelId": "1497162628429123664",
+    "disposChannelId": "1497162814840766504",
+    "calendarStyle": "parchment"
+  },
+  "monthBlocks": {
+    "2026-04": {
+      "monthKey": "2026-04",
+      "channelId": "1497162814840766504",
+      "messageId": "1497641830043353108",
+      "emojiToDates": {
+        "🇦": [
+          "2026-04-25"
+        ],
+        "🇧": [
+          "2026-04-26"
+        ]
+      }
+    },
+    "2026-05": {
+      "monthKey": "2026-05",
+      "channelId": "1497162814840766504",
+      "messageId": "1497641838960578733",
+      "emojiToDates": {
+        "🇦": [
+          "2026-05-01"
+        ],
+        "🇧": [
+          "2026-05-02"
+        ],
+        "🇨": [
+          "2026-05-03"
+        ],
+        "🇩": [
+          "2026-05-08"
+        ],
+        "🇪": [
+          "2026-05-09"
+        ],
+        "🇫": [
+          "2026-05-10"
+        ],
+        "🇬": [
+          "2026-05-14"
+        ],
+        "🇭": [
+          "2026-05-16"
+        ],
+        "🇮": [
+          "2026-05-17"
+        ],
+        "🇯": [
+          "2026-05-23"
+        ],
+        "🇰": [
+          "2026-05-24"
+        ],
+        "🇱": [
+          "2026-05-25"
+        ],
+        "🇲": [
+          "2026-05-30"
+        ],
+        "🇳": [
+          "2026-05-31"
+        ]
+      }
+    },
+    "2026-06": {
+      "monthKey": "2026-06",
+      "channelId": "1497162814840766504",
+      "messageId": "1497641881541283963",
+      "emojiToDates": {
+        "🇦": [
+          "2026-06-06"
+        ],
+        "🇧": [
+          "2026-06-07"
+        ],
+        "🇨": [
+          "2026-06-13"
+        ],
+        "🇩": [
+          "2026-06-14"
+        ],
+        "🇪": [
+          "2026-06-20"
+        ],
+        "🇫": [
+          "2026-06-21"
+        ]
+      }
+    }
+  },
+  "events": {
+    "2026-04-25": {
+      "dateKey": "2026-04-25",
+      "label": "sam. 25/04/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-04"
+    },
+    "2026-04-26": {
+      "dateKey": "2026-04-26",
+      "label": "dim. 26/04/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-04"
+    },
+    "2026-05-01": {
+      "dateKey": "2026-05-01",
+      "label": "ven. 01/05/2026",
+      "participants": [
+        "259082578626215946",
+        "259435476765769729",
+        "240495051929550849"
+      ],
+      "manualNames": [
+        "Gwendoline",
+        "Roger",
+        "Robert",
+        "Pamela"
+      ],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-02": {
+      "dateKey": "2026-05-02",
+      "label": "sam. 02/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-03": {
+      "dateKey": "2026-05-03",
+      "label": "dim. 03/05/2026",
+      "participants": [
+        "259082578626215946"
+      ],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-08": {
+      "dateKey": "2026-05-08",
+      "label": "ven. 08/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-09": {
+      "dateKey": "2026-05-09",
+      "label": "sam. 09/05/2026",
+      "participants": [
+        "259082578626215946"
+      ],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-10": {
+      "dateKey": "2026-05-10",
+      "label": "dim. 10/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-14": {
+      "dateKey": "2026-05-14",
+      "label": "jeu. 14/05/2026",
+      "participants": [
+        "259082578626215946"
+      ],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-16": {
+      "dateKey": "2026-05-16",
+      "label": "sam. 16/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-17": {
+      "dateKey": "2026-05-17",
+      "label": "dim. 17/05/2026",
+      "participants": [
+        "259082578626215946"
+      ],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-23": {
+      "dateKey": "2026-05-23",
+      "label": "sam. 23/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-24": {
+      "dateKey": "2026-05-24",
+      "label": "dim. 24/05/2026",
+      "participants": [
+        "259082578626215946"
+      ],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-25": {
+      "dateKey": "2026-05-25",
+      "label": "lun. 25/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-30": {
+      "dateKey": "2026-05-30",
+      "label": "sam. 30/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-05-31": {
+      "dateKey": "2026-05-31",
+      "label": "dim. 31/05/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-05"
+    },
+    "2026-06-06": {
+      "dateKey": "2026-06-06",
+      "label": "sam. 06/06/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-06"
+    },
+    "2026-06-07": {
+      "dateKey": "2026-06-07",
+      "label": "dim. 07/06/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-06"
+    },
+    "2026-06-13": {
+      "dateKey": "2026-06-13",
+      "label": "sam. 13/06/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-06"
+    },
+    "2026-06-14": {
+      "dateKey": "2026-06-14",
+      "label": "dim. 14/06/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-06"
+    },
+    "2026-06-20": {
+      "dateKey": "2026-06-20",
+      "label": "sam. 20/06/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-06"
+    },
+    "2026-06-21": {
+      "dateKey": "2026-06-21",
+      "label": "dim. 21/06/2026",
+      "participants": [],
+      "manualNames": [],
+      "locked": false,
+      "movedToDraft": false,
+      "disposChannelId": "1497162814840766504",
+      "monthKey": "2026-06"
+    }
+  }
+}
